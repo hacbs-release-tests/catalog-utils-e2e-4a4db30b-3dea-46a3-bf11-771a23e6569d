@@ -120,7 +120,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: send-message
-      image: quay.io/konflux-ci/release-service-utils@sha256:decbbc2eeb4f125079eeeab65d03ec4b363adfae97154c4c096a0521d2dc039c
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:c866c83f6443fcdb2821b10aad184ca26b6cdb2068f7bd6e17b8d4d194882137
       computeResources:
         limits:
           memory: 256Mi
